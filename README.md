@@ -11,6 +11,8 @@
 
 # Verifly MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-james-sib-verifly-mcp-server-18e340e5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-james-sib-verifly-mcp-server-18e340e5)
+
 Agent-native **email verification** over the
 [Model Context Protocol](https://modelcontextprotocol.io). This server gives any
 MCP client — Cline, Claude Desktop, Claude Code, Cursor, Windsurf — a clean set
